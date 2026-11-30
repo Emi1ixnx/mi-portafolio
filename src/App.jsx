@@ -1,10 +1,16 @@
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import Proyectos from './components/Proyectos'
+
 function App() {
   return (
-    <main>
-      <h1>Emiliano Aguilar</h1>
-      <p>Estudiante de Ingeniería en Computación</p>
-      <p>Desarrollador Web en proceso lol</p>
-    </main>
+    <>
+      <Navbar />
+      <main className="container">
+        <Hero />
+        <Proyectos />
+      </main>
+    </>
   )
 }
 
