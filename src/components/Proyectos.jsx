@@ -15,7 +15,7 @@ function Proyectos() {
       <h2>Proyectos</h2>
       <div className="row g-4">
         {proyectos.map(p => (
-          <Proyecto key={p.id} nombre={p.nombre} descripcion={p.descripcion} />
+          <Proyecto key={p._id} nombre={p.nombre} descripcion={p.descripcion} />
         ))}
       </div>
     </section>
